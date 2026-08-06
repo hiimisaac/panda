@@ -544,6 +544,7 @@ class Panda:
       "som_reset_triggered": a[24],
       "sound_output_level": a[25],
       "temperature": a[26],
+      "controls_allowed_lateral": a[27],
     }
 
   @ensure_health_packet_version
