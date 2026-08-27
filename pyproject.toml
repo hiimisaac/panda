@@ -14,7 +14,7 @@ classifiers = [
 dependencies = [
   "libusb1",
   "libusb-package",
-  "opendbc @ git+https://github.com/commaai/opendbc.git@master#egg=opendbc",
+  "opendbc @ git+https://github.com/hiimisaac/opendbc.git@6f37c0c4c7d3d5a9949c1dc80811fa8c300f58e8#egg=opendbc",
   "spidev; platform_system == 'Linux'",  # runtime dependency on comma four
 ]
 
